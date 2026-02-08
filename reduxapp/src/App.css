@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #1f1f1f, #3a0f0f);
+  font-family: 'Poppins', sans-serif;
+}
+
+.redux-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.redux-card {
+  width: 420px;
+  background: #111;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.5);
+  border-left: 10px solid #c62828;
+}
+
+.redux-title {
+  font-size: 30px;
+  color: #ff5252;
+  margin-bottom: 6px;
+}
+
+.redux-subtitle {
+  font-size: 14px;
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+.redux-count-box {
+  font-size: 56px;
+  font-weight: 700;
+  background: #222;
+  color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.redux-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.redux-btn {
+  width: 48%;
+  padding: 14px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 6px;
+}
+
+.increment {
+  background: linear-gradient(135deg, #2e7d32, #4caf50);
+}
+
+.decrement {
+  background: linear-gradient(135deg, #c62828, #e53935);
+}
+
+.redux-btn:hover {
+  opacity: 0.9;
+}
